@@ -1,0 +1,19 @@
+version: 1.0
+runtime: nodejs22
+build:
+  commands:
+    build:
+      - npm install --no-audit --no-fund
+      - npm run build
+      - npx esbuild server.ts --bundle --platform=node --format=esm --packages=external --outfile=server.js
+run:
+  runtime-version: 22
+  command: node server.js
+  network:
+    port: 3000
+    env: PORT
+  env:
+    - name: NODE_ENV
+      value: production
+    - name: AWS_MODERATE_API_URL
+      value: https://8pkdxeyxc6.execute-api.ap-southeast-2.amazonaws.com/moderate
