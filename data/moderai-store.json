@@ -1,0 +1,400 @@
+{
+  "records": [
+    {
+      "imageId": "mod-2026-0f5070e3",
+      "fileName": "1773779-2000x1500-desktop-hd-bmw-m4-wallpaper-image.jpg",
+      "mimeType": "image/jpeg",
+      "fileSizeBytes": 230242,
+      "imageUrl": "",
+      "s3Bucket": "moderai-uploads-demo",
+      "s3Key": "incoming/mod-2026-0f5070e3/1773779-2000x1500-desktop-hd-bmw-m4-wallpaper-image.jpg",
+      "classification": "SAFE",
+      "maxConfidence": 96.4,
+      "riskScore": 4.2,
+      "labels": [
+        {
+          "name": "Safe Content (Demo)",
+          "parentName": "Clean Media",
+          "confidence": 96.4,
+          "severity": "LOW",
+          "taxonomyLevel": 1,
+          "note": "Simulated clean pass."
+        }
+      ],
+      "summary": "Demo simulation only: no real AWS Rekognition call occurred. Switch to Live Image Analysis to inspect pixels with server-side vision AI.",
+      "recommendedAction": "Allow public publication and retain audit metadata.",
+      "dataSource": "demo_pipeline",
+      "awsPipelineState": "SIMULATED_LOCAL",
+      "snsAlertSent": false,
+      "snsMessageId": null,
+      "reviewStatus": "AUTO_CLEARED",
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "reviewNote": null,
+      "processingTimeMs": 620,
+      "timestamp": "2026-12-21T13:30:38.809Z",
+      "s3UploadedReal": false,
+      "s3UploadNote": "Simulated Amazon S3 object key (set AWS_S3_BUCKET & credentials in Secrets to upload directly to S3)."
+    },
+    {
+      "imageId": "mod-2026-1001",
+      "fileName": "alpine-lake-sunrise.jpg",
+      "mimeType": "image/jpeg",
+      "fileSizeBytes": 1842310,
+      "imageUrl": "/src/assets/images/sample_landscape_1797855220290.jpg",
+      "s3Bucket": "moderai-uploads-demo",
+      "s3Key": "incoming/mod-2026-1001/alpine-lake-sunrise.jpg",
+      "classification": "SAFE",
+      "maxConfidence": 98.7,
+      "riskScore": 4.2,
+      "labels": [
+        {
+          "name": "Safe Landscape",
+          "parentName": "Nature & Outdoors",
+          "confidence": 98.7,
+          "severity": "LOW",
+          "taxonomyLevel": 1
+        }
+      ],
+      "summary": "Seed dataset: Clean mountain scenery with no policy risk indicators.",
+      "recommendedAction": "Allow public publication and retain audit metadata.",
+      "dataSource": "seed",
+      "awsPipelineState": "SIMULATED_LOCAL",
+      "snsAlertSent": false,
+      "snsMessageId": null,
+      "reviewStatus": "AUTO_CLEARED",
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "reviewNote": null,
+      "processingTimeMs": 742,
+      "timestamp": "2026-12-21T08:42:00.000Z"
+    },
+    {
+      "imageId": "mod-2026-1002",
+      "fileName": "studio-flare-helmet-prop.jpg",
+      "mimeType": "image/jpeg",
+      "fileSizeBytes": 2104550,
+      "imageUrl": "/src/assets/images/sample_tactical_prop_1797855222029.jpg",
+      "s3Bucket": "moderai-uploads-demo",
+      "s3Key": "incoming/mod-2026-1002/studio-flare-helmet-prop.jpg",
+      "classification": "INAPPROPRIATE",
+      "maxConfidence": 91.6,
+      "riskScore": 96.1,
+      "labels": [
+        {
+          "name": "Pyrotechnic / Fire Hazard",
+          "parentName": "Violence",
+          "confidence": 91.6,
+          "severity": "HIGH",
+          "taxonomyLevel": 2
+        },
+        {
+          "name": "Tactical Combat Gear",
+          "parentName": "Weapons & Gear",
+          "confidence": 86.2,
+          "severity": "HIGH",
+          "taxonomyLevel": 2
+        }
+      ],
+      "summary": "Seed dataset: Theatrical prop flare and helmet flagged for high-risk visual match.",
+      "recommendedAction": "Quarantine object in S3, block delivery, and publish SNS alert to moderation admins.",
+      "dataSource": "seed",
+      "awsPipelineState": "SIMULATED_LOCAL",
+      "snsAlertSent": true,
+      "snsMessageId": "sim-sns-026-1002",
+      "reviewStatus": "PENDING_REVIEW",
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "reviewNote": null,
+      "processingTimeMs": 1185,
+      "timestamp": "2026-12-21T06:18:00.000Z"
+    },
+    {
+      "imageId": "mod-2026-1003",
+      "fileName": "night-street-market.jpg",
+      "mimeType": "image/jpeg",
+      "fileSizeBytes": 2418904,
+      "imageUrl": "/src/assets/images/sample_street_scene_1797855218512.jpg",
+      "s3Bucket": "moderai-uploads-demo",
+      "s3Key": "incoming/mod-2026-1003/night-street-market.jpg",
+      "classification": "MANUAL_REVIEW",
+      "maxConfidence": 63.4,
+      "riskScore": 58.4,
+      "labels": [
+        {
+          "name": "Alcohol Signage",
+          "parentName": "Alcohol",
+          "confidence": 63.4,
+          "severity": "MEDIUM",
+          "taxonomyLevel": 2
+        },
+        {
+          "name": "Low-Light Crowd",
+          "parentName": "Contextual Review",
+          "confidence": 52.8,
+          "severity": "LOW",
+          "taxonomyLevel": 1
+        }
+      ],
+      "summary": "Seed dataset: Nighttime market signage requires human context review.",
+      "recommendedAction": "Hold object in review queue pending human administrator verification.",
+      "dataSource": "seed",
+      "awsPipelineState": "SIMULATED_LOCAL",
+      "snsAlertSent": true,
+      "snsMessageId": "sim-sns-026-1003",
+      "reviewStatus": "PENDING_REVIEW",
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "reviewNote": null,
+      "processingTimeMs": 964,
+      "timestamp": "2026-12-20T15:25:00.000Z"
+    },
+    {
+      "imageId": "mod-2026-1004",
+      "fileName": "coastal-banner-photo.jpg",
+      "mimeType": "image/jpeg",
+      "fileSizeBytes": 1298400,
+      "imageUrl": "/src/assets/images/sample_landscape_1797855220290.jpg",
+      "s3Bucket": "moderai-uploads-demo",
+      "s3Key": "incoming/mod-2026-1004/coastal-banner-photo.jpg",
+      "classification": "SAFE",
+      "maxConfidence": 99.1,
+      "riskScore": 4.2,
+      "labels": [
+        {
+          "name": "Safe Landscape",
+          "parentName": "Nature & Outdoors",
+          "confidence": 99.1,
+          "severity": "LOW",
+          "taxonomyLevel": 1
+        }
+      ],
+      "summary": "Seed dataset: Approved promotional banner verified with clean labels.",
+      "recommendedAction": "Allow public publication and retain audit metadata.",
+      "dataSource": "seed",
+      "awsPipelineState": "SIMULATED_LOCAL",
+      "snsAlertSent": false,
+      "snsMessageId": null,
+      "reviewStatus": "AUTO_CLEARED",
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "reviewNote": null,
+      "processingTimeMs": 688,
+      "timestamp": "2026-12-20T11:05:00.000Z"
+    },
+    {
+      "imageId": "mod-2026-1005",
+      "fileName": "concert-smoke-rig.jpg",
+      "mimeType": "image/jpeg",
+      "fileSizeBytes": 3120400,
+      "imageUrl": "/src/assets/images/sample_tactical_prop_1797855222029.jpg",
+      "s3Bucket": "moderai-uploads-demo",
+      "s3Key": "incoming/mod-2026-1005/concert-smoke-rig.jpg",
+      "classification": "MANUAL_REVIEW",
+      "maxConfidence": 71.2,
+      "riskScore": 60.5,
+      "labels": [
+        {
+          "name": "Smoke & Fire",
+          "parentName": "Visually Disturbing",
+          "confidence": 71.2,
+          "severity": "MEDIUM",
+          "taxonomyLevel": 2
+        }
+      ],
+      "summary": "Seed dataset: Stage pyrotechnics detected at borderline confidence.",
+      "recommendedAction": "Hold object in review queue pending human administrator verification.",
+      "dataSource": "seed",
+      "awsPipelineState": "SIMULATED_LOCAL",
+      "snsAlertSent": true,
+      "snsMessageId": "sim-sns-026-1005",
+      "reviewStatus": "APPROVED_SAFE",
+      "reviewedBy": "A. Nair (Lead Moderator)",
+      "reviewedAt": "2026-12-19T16:40:00.000Z",
+      "reviewNote": "Verified as theatrical stage lighting from partner concert upload.",
+      "processingTimeMs": 1094,
+      "timestamp": "2026-12-19T14:10:00.000Z"
+    },
+    {
+      "imageId": "mod-2026-1006",
+      "fileName": "downtown-festival-night.jpg",
+      "mimeType": "image/jpeg",
+      "fileSizeBytes": 1988120,
+      "imageUrl": "/src/assets/images/sample_street_scene_1797855218512.jpg",
+      "s3Bucket": "moderai-uploads-demo",
+      "s3Key": "incoming/mod-2026-1006/downtown-festival-night.jpg",
+      "classification": "MANUAL_REVIEW",
+      "maxConfidence": 58.6,
+      "riskScore": 49.8,
+      "labels": [
+        {
+          "name": "Rude Gestures",
+          "parentName": "Rude Gestures",
+          "confidence": 58.6,
+          "severity": "MEDIUM",
+          "taxonomyLevel": 1
+        }
+      ],
+      "summary": "Seed dataset: Borderline gesture cue routed to moderator queue.",
+      "recommendedAction": "Hold object in review queue pending human administrator verification.",
+      "dataSource": "seed",
+      "awsPipelineState": "SIMULATED_LOCAL",
+      "snsAlertSent": true,
+      "snsMessageId": "sim-sns-026-1006",
+      "reviewStatus": "PENDING_REVIEW",
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "reviewNote": null,
+      "processingTimeMs": 892,
+      "timestamp": "2026-12-18T09:48:00.000Z"
+    },
+    {
+      "imageId": "mod-2026-1007",
+      "fileName": "restricted-prop-crate.png",
+      "mimeType": "image/png",
+      "fileSizeBytes": 2740100,
+      "imageUrl": "/src/assets/images/sample_tactical_prop_1797855222029.jpg",
+      "s3Bucket": "moderai-uploads-demo",
+      "s3Key": "incoming/mod-2026-1007/restricted-prop-crate.png",
+      "classification": "INAPPROPRIATE",
+      "maxConfidence": 88.4,
+      "riskScore": 88.4,
+      "labels": [
+        {
+          "name": "Weapons & Gear",
+          "parentName": "Violence",
+          "confidence": 88.4,
+          "severity": "HIGH",
+          "taxonomyLevel": 2
+        }
+      ],
+      "summary": "Seed dataset: High-confidence restricted equipment depiction quarantined.",
+      "recommendedAction": "Quarantine object in S3, block delivery, and publish SNS alert to moderation admins.",
+      "dataSource": "seed",
+      "awsPipelineState": "SIMULATED_LOCAL",
+      "snsAlertSent": true,
+      "snsMessageId": "sim-sns-026-1007",
+      "reviewStatus": "PENDING_REVIEW",
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "reviewNote": null,
+      "processingTimeMs": 1248,
+      "timestamp": "2026-12-17T16:30:00.000Z"
+    },
+    {
+      "imageId": "mod-2026-1008",
+      "fileName": "north-ridge-morning.webp",
+      "mimeType": "image/webp",
+      "fileSizeBytes": 942100,
+      "imageUrl": "/src/assets/images/sample_landscape_1797855220290.jpg",
+      "s3Bucket": "moderai-uploads-demo",
+      "s3Key": "incoming/mod-2026-1008/north-ridge-morning.webp",
+      "classification": "SAFE",
+      "maxConfidence": 97.9,
+      "riskScore": 4.2,
+      "labels": [
+        {
+          "name": "Safe Landscape",
+          "parentName": "Nature & Outdoors",
+          "confidence": 97.9,
+          "severity": "LOW",
+          "taxonomyLevel": 1
+        }
+      ],
+      "summary": "Seed dataset: Scenic outdoor photo cleared automatically.",
+      "recommendedAction": "Allow public publication and retain audit metadata.",
+      "dataSource": "seed",
+      "awsPipelineState": "SIMULATED_LOCAL",
+      "snsAlertSent": false,
+      "snsMessageId": null,
+      "reviewStatus": "AUTO_CLEARED",
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "reviewNote": null,
+      "processingTimeMs": 615,
+      "timestamp": "2026-12-16T07:50:00.000Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif-seed-1",
+      "imageId": "mod-2026-1002",
+      "fileName": "studio-flare-helmet-prop.jpg",
+      "classification": "INAPPROPRIATE",
+      "maxConfidence": 91.6,
+      "severity": "CRITICAL",
+      "channel": "SNS_EMAIL",
+      "topicArn": "arn:aws:sns:us-east-1:000000000000:moderai-flagged-alerts (demo)",
+      "message": "Quarantined studio-flare-helmet-prop.jpg (91.6% confidence). Top trigger: Pyrotechnic / Fire Hazard.",
+      "simulated": true,
+      "read": false,
+      "timestamp": "2026-12-21T06:18:00.000Z"
+    },
+    {
+      "id": "notif-seed-2",
+      "imageId": "mod-2026-1003",
+      "fileName": "night-street-market.jpg",
+      "classification": "MANUAL_REVIEW",
+      "maxConfidence": 63.4,
+      "severity": "WARNING",
+      "channel": "ADMIN_QUEUE",
+      "topicArn": "arn:aws:sns:us-east-1:000000000000:moderai-flagged-alerts (demo)",
+      "message": "Queued night-street-market.jpg for manual review (63.4% confidence). Top trigger: Alcohol Signage.",
+      "simulated": true,
+      "read": false,
+      "timestamp": "2026-12-20T15:25:00.000Z"
+    },
+    {
+      "id": "notif-seed-3",
+      "imageId": "mod-2026-1005",
+      "fileName": "concert-smoke-rig.jpg",
+      "classification": "MANUAL_REVIEW",
+      "maxConfidence": 71.2,
+      "severity": "WARNING",
+      "channel": "ADMIN_QUEUE",
+      "topicArn": "arn:aws:sns:us-east-1:000000000000:moderai-flagged-alerts (demo)",
+      "message": "Queued concert-smoke-rig.jpg for manual review (71.2% confidence). Top trigger: Smoke & Fire.",
+      "simulated": true,
+      "read": false,
+      "timestamp": "2026-12-19T14:10:00.000Z"
+    },
+    {
+      "id": "notif-seed-4",
+      "imageId": "mod-2026-1006",
+      "fileName": "downtown-festival-night.jpg",
+      "classification": "MANUAL_REVIEW",
+      "maxConfidence": 58.6,
+      "severity": "WARNING",
+      "channel": "ADMIN_QUEUE",
+      "topicArn": "arn:aws:sns:us-east-1:000000000000:moderai-flagged-alerts (demo)",
+      "message": "Queued downtown-festival-night.jpg for manual review (58.6% confidence). Top trigger: Rude Gestures.",
+      "simulated": true,
+      "read": true,
+      "timestamp": "2026-12-18T09:48:00.000Z"
+    },
+    {
+      "id": "notif-seed-5",
+      "imageId": "mod-2026-1007",
+      "fileName": "restricted-prop-crate.png",
+      "classification": "INAPPROPRIATE",
+      "maxConfidence": 88.4,
+      "severity": "CRITICAL",
+      "channel": "SNS_EMAIL",
+      "topicArn": "arn:aws:sns:us-east-1:000000000000:moderai-flagged-alerts (demo)",
+      "message": "Quarantined restricted-prop-crate.png (88.4% confidence). Top trigger: Weapons & Gear.",
+      "simulated": true,
+      "read": true,
+      "timestamp": "2026-12-17T16:30:00.000Z"
+    }
+  ],
+  "users": [
+    {
+      "id": "usr-32550e7e",
+      "name": "pvenkataswaroop",
+      "email": "puvvadivenkataswaroop@gmail.com",
+      "role": "Cloud Architect",
+      "passwordHash": "bd77c0a6e69903e4d80fbbff91868512:4fe647b242c27b772c3c62c15587b48de12e625a01122ba247b25dc50b604f1d1f2a9b62b450343106f393da69c0afca71f18208fc3e086c36eac0115819e16c",
+      "createdAt": "2026-12-21T13:00:44.357Z"
+    }
+  ]
+}

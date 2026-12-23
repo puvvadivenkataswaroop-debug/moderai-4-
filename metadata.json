@@ -1,0 +1,6 @@
+{
+  "name": "MODERAI",
+  "description": "Cloud-Based Automated Image Moderation Pipeline Using AWS Rekognition. See the Risk. Detect the Content. Protect the Digital World.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
